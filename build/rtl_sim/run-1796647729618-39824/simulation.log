@@ -1,0 +1,39 @@
+#-----------------------------------------------------------
+# xsim v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Mon Dec  7 04:48:56 2026
+# Process ID: 32856
+# Current directory: C:/Users/Admin/ECE520_LiDAR/build/rtl_sim/run-1796647729618-39824
+# Command line: xsim.exe -log simulation.log -mode tcl -source {xsim.dir/lidar_accel_sim/xsim_script.tcl}
+# Log file: C:/Users/Admin/ECE520_LiDAR/build/rtl_sim/run-1796647729618-39824/simulation.log
+# Journal file: C:/Users/Admin/ECE520_LiDAR/build/rtl_sim/run-1796647729618-39824\xsim.jou
+# Running On: DESKTOP-4CN77FB, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 16, Host memory: 68388 MB
+#-----------------------------------------------------------
+source xsim.dir/lidar_accel_sim/xsim_script.tcl
+# xsim {lidar_accel_sim} -wdb {lidar_accel_tb.wdb} -autoloadwcfg -tclbatch {capture_waveforms.tcl} -onfinish quit -onerror quit
+Time resolution is 1 ps
+source capture_waveforms.tcl
+## log_wave -r /
+WARNING: [Simtcl 6-197] One or more HDL objects could not be logged because of object type or size limitations.  To see details please rerun the command with -verbose (-v).
+## run all
+Note: Checked ordered X, Y and flags for all 360 angles
+Time: 7266 ns  Iteration: 0  Process: /lidar_accel_tb/line__34  File: C:/Users/Admin/ECE520_LiDAR/lidar_accel_tb.vhd
+Note: Checked range limits, sector minima and LD0 assertion
+Time: 7526 ns  Iteration: 0  Process: /lidar_accel_tb/line__34  File: C:/Users/Admin/ECE520_LiDAR/lidar_accel_tb.vhd
+Note: FIFO full waveform marker
+Time: 7886 ns  Iteration: 0  Process: /lidar_accel_tb/line__34  File: C:/Users/Admin/ECE520_LiDAR/lidar_accel_tb.vhd
+Note: Checked 35 ordered results with 17 stalled clock cycles
+Time: 8296 ns  Iteration: 0  Process: /lidar_accel_tb/line__34  File: C:/Users/Admin/ECE520_LiDAR/lidar_accel_tb.vhd
+Note: Checked flush and a successful scan after abort
+Time: 8436 ns  Iteration: 0  Process: /lidar_accel_tb/line__34  File: C:/Users/Admin/ECE520_LiDAR/lidar_accel_tb.vhd
+Note: Checked single acceptance per tag and repeated payload with a new tag
+Time: 8626 ns  Iteration: 0  Process: /lidar_accel_tb/line__34  File: C:/Users/Admin/ECE520_LiDAR/lidar_accel_tb.vhd
+Note: Steering guidance waveform marker
+Time: 8626 ns  Iteration: 0  Process: /lidar_accel_tb/line__34  File: C:/Users/Admin/ECE520_LiDAR/lidar_accel_tb.vhd
+Failure: X or result order wrong at angle 0
+Time: 8696 ns  Iteration: 0  Process: /lidar_accel_tb/line__34  File: C:/Users/Admin/ECE520_LiDAR/lidar_accel_tb.vhd
+$finish called at time : 8696 ns
+exit 0
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 04:48:58 2026...

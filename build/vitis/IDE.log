@@ -1,0 +1,32 @@
+05:02:54 DEBUG : Logs will be stored at 'C:/Users/Admin/ECE520_LiDAR/build/vitis/IDE.log'.
+05:02:54 INFO  : Registering command handlers for Vitis TCF services
+05:02:54 INFO  : Platform repository initialization has completed.
+05:02:54 INFO  : Successfully done query RDI_DATADIR 
+05:02:55 INFO  : plnx-install-location is set to ''
+05:03:02 INFO  : Platform 'lidar_system' is added to custom repositories.
+05:03:20 INFO  : Checking for BSP changes to sync application flags for project 'lidar_app'...
+05:03:35 ERROR : xsct server communication channel has closed unexpectedly.
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:186) ~[?:?]
+	at java.net.SocketInputStream.read(SocketInputStream.java:140) ~[?:?]
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:290) ~[?:?]
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:351) ~[?:?]
+	at java.io.FilterInputStream.read(FilterInputStream.java:107) ~[?:?]
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:186) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:85) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:329) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+03:26:52 DEBUG : Logs will be stored at 'C:/Users/Admin/ECE520_LiDAR/build/vitis/IDE.log'.
+03:26:53 INFO  : Registering command handlers for Vitis TCF services
+03:26:54 INFO  : Platform repository initialization has completed.
+03:26:54 INFO  : plnx-install-location is set to ''
+03:27:11 INFO  : Checking for BSP changes to sync application flags for project 'lidar_app'...
+03:27:32 ERROR : xsct server communication channel has closed unexpectedly.
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:186) ~[?:?]
+	at java.net.SocketInputStream.read(SocketInputStream.java:140) ~[?:?]
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:290) ~[?:?]
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:351) ~[?:?]
+	at java.io.FilterInputStream.read(FilterInputStream.java:107) ~[?:?]
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:186) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:85) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:329) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]

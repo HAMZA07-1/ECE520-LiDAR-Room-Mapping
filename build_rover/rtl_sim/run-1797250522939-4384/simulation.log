@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# xsim v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Mon Dec 14 04:15:26 2026
+# Process ID: 30208
+# Current directory: C:/Users/Admin/ECE520_LiDAR/build_rover/rtl_sim/run-1797250522939-4384
+# Command line: xsim.exe -log simulation.log -mode tcl -source {xsim.dir/drive_control_sim/xsim_script.tcl}
+# Log file: C:/Users/Admin/ECE520_LiDAR/build_rover/rtl_sim/run-1797250522939-4384/simulation.log
+# Journal file: C:/Users/Admin/ECE520_LiDAR/build_rover/rtl_sim/run-1797250522939-4384\xsim.jou
+# Running On: DESKTOP-4CN77FB, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 16, Host memory: 68388 MB
+#-----------------------------------------------------------
+source xsim.dir/drive_control_sim/xsim_script.tcl
+# xsim {drive_control_sim} -wdb {drive_control_tb.wdb} -autoloadwcfg -tclbatch {capture_waveforms.tcl} -onfinish quit -onerror quit
+Time resolution is 1 ps
+source capture_waveforms.tcl
+## log_wave -r /
+WARNING: [Simtcl 6-197] One or more HDL objects could not be logged because of object type or size limitations.  To see details please rerun the command with -verbose (-v).
+## run all
+Note: Checked manual ramp, PWM duty and direction
+Time: 20095 ns  Iteration: 0  Process: /drive_control_tb/stimulus  File: C:/Users/Admin/ECE520_LiDAR/drive_control_tb.vhd
+Note: Checked reversal through zero duty
+Time: 42095 ns  Iteration: 0  Process: /drive_control_tb/stimulus  File: C:/Users/Admin/ECE520_LiDAR/drive_control_tb.vhd
+Note: Checked watchdog stop
+Time: 76635 ns  Iteration: 0  Process: /drive_control_tb/stimulus  File: C:/Users/Admin/ECE520_LiDAR/drive_control_tb.vhd
+Note: Checked trip latch, disarm and re-arm
+Time: 108635 ns  Iteration: 0  Process: /drive_control_tb/stimulus  File: C:/Users/Admin/ECE520_LiDAR/drive_control_tb.vhd
+Note: Checked auto mode for forward, left, right and stop
+Time: 130635 ns  Iteration: 0  Process: /drive_control_tb/stimulus  File: C:/Users/Admin/ECE520_LiDAR/drive_control_tb.vhd
+Note: Checked quadrature counting and glitch rejection
+Time: 131895 ns  Iteration: 0  Process: /drive_control_tb/stimulus  File: C:/Users/Admin/ECE520_LiDAR/drive_control_tb.vhd
+Note: PASS: drive PWM, ramp, reversal, watchdog, auto guidance and encoders
+Time: 131895 ns  Iteration: 0  Process: /drive_control_tb/stimulus  File: C:/Users/Admin/ECE520_LiDAR/drive_control_tb.vhd
+$finish called at time : 131915 ns : File "C:/Users/Admin/ECE520_LiDAR/drive_control_tb.vhd" Line 229
+exit 0
+INFO: [Common 17-206] Exiting xsim at Mon Dec 14 04:15:28 2026...

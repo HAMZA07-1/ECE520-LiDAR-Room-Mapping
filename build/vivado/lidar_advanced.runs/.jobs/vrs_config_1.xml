@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="lidar_system_ps_0_synth_1" LaunchDir="C:/Users/Admin/ECE520_LiDAR/build/vivado/lidar_advanced.runs/lidar_system_ps_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="lidar_system_xbar_0_synth_1" LaunchDir="C:/Users/Admin/ECE520_LiDAR/build/vivado/lidar_advanced.runs/lidar_system_xbar_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="lidar_system_scan_status_0_synth_1" LaunchDir="C:/Users/Admin/ECE520_LiDAR/build/vivado/lidar_advanced.runs/lidar_system_scan_status_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="lidar_system_reset_0_synth_1" LaunchDir="C:/Users/Admin/ECE520_LiDAR/build/vivado/lidar_advanced.runs/lidar_system_reset_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="lidar_system_auto_pc_0_synth_1" LaunchDir="C:/Users/Admin/ECE520_LiDAR/build/vivado/lidar_advanced.runs/lidar_system_auto_pc_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="lidar_system_scan_io_0_synth_1" LaunchDir="C:/Users/Admin/ECE520_LiDAR/build/vivado/lidar_advanced.runs/lidar_system_scan_io_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="lidar_system_lidar_accel_0_0_synth_1" LaunchDir="C:/Users/Admin/ECE520_LiDAR/build/vivado/lidar_advanced.runs/lidar_system_lidar_accel_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_1" LaunchDir="C:/Users/Admin/ECE520_LiDAR/build/vivado/lidar_advanced.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="lidar_system_ps_0_synth_1"/>
+		<Parent Id="lidar_system_xbar_0_synth_1"/>
+		<Parent Id="lidar_system_scan_status_0_synth_1"/>
+		<Parent Id="lidar_system_reset_0_synth_1"/>
+		<Parent Id="lidar_system_auto_pc_0_synth_1"/>
+		<Parent Id="lidar_system_scan_io_0_synth_1"/>
+		<Parent Id="lidar_system_lidar_accel_0_0_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+

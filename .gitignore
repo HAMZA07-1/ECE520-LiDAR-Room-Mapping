@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.Xil/
+*.jou
+*.backup.log
+dist/
+*.zip
+build/vitis/.metadata/.plugins/org.eclipse.core.resources/.history/

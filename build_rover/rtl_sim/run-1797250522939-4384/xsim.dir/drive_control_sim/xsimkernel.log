@@ -1,0 +1,7 @@
+Running: xsim.dir/drive_control_sim/xsimk.exe -wdb drive_control_tb.wdb -simmode gui -simrunnum 0 -socket 54157
+Design successfully loaded
+Design Loading Memory Usage: 10492 KB (Peak: 10492 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 15104 KB (Peak: 15104 KB)
+Simulation CPU Usage: 46 ms

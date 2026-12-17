@@ -1,0 +1,23 @@
+Vivado Simulator v2023.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2023.1/bin/unwrapped/win64.o/xelab.exe -debug typical work.lidar_accel_tb -s lidar_accel_sim 
+Multi-threading is on. Using 22 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.math_real
+Compiling package std.env
+Compiling package work.trig_rom_pkg
+Compiling architecture rtl of entity work.lidar_guidance [lidar_guidance_default]
+Compiling architecture rtl of entity work.lidar_fifo [\lidar_fifo(width=25)\]
+Compiling architecture rtl of entity work.lidar_fifo [\lidar_fifo(width=34)\]
+Compiling architecture rtl of entity work.lidar_accel [lidar_accel_default]
+Compiling architecture test of entity work.lidar_accel_tb
+Built simulation snapshot lidar_accel_sim

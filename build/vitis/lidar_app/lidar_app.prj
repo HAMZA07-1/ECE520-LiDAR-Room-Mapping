@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="lidar_app" location="C:/Users/Admin/ECE520_LiDAR/build/vitis/lidar_app" platform="C:/Users/Admin/ECE520_LiDAR/build/vitis/lidar_system/export/lidar_system/lidar_system.xpfm" platformUID="xilinx:zybo-z7-10::0.0(custom)" systemProject="lidar_app_system" sysConfig="lidar_system" runtime="cpp" cpu="standalone_domain" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="7bb400538541a533d29e0242f3d2bd16">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.1306717891" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.2087807901" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>

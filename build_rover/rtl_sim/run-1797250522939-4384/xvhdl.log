@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Admin/ECE520_LiDAR/drive_control.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'drive_control'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Admin/ECE520_LiDAR/drive_control_tb.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'drive_control_tb'

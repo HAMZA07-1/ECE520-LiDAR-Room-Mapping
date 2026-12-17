@@ -1,0 +1,1 @@
+-debug "typical" "work.lidar_accel_tb" -s "lidar_accel_sim" 

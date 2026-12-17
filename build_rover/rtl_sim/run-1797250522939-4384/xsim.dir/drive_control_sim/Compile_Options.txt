@@ -1,0 +1,1 @@
+-debug "typical" "work.drive_control_tb" -s "drive_control_sim" 

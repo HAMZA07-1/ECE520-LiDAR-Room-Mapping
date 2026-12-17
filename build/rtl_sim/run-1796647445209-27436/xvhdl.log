@@ -1,0 +1,13 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Admin/ECE520_LiDAR/trig_rom_pkg.vhd" into library work
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Admin/ECE520_LiDAR/lidar_fifo.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'lidar_fifo'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Admin/ECE520_LiDAR/lidar_guidance.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'lidar_guidance'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Admin/ECE520_LiDAR/lidar_accel.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'lidar_accel'
+ERROR: [VRFC 10-724] found '2' definitions of operator "&", cannot determine exact overloaded matching definition for "&" [C:/Users/Admin/ECE520_LiDAR/lidar_accel.vhd:259]
+ERROR: [VRFC 10-724] found '2' definitions of operator "&", cannot determine exact overloaded matching definition for "&" [C:/Users/Admin/ECE520_LiDAR/lidar_accel.vhd:260]
+ERROR: [VRFC 10-724] found '2' definitions of operator "&", cannot determine exact overloaded matching definition for "&" [C:/Users/Admin/ECE520_LiDAR/lidar_accel.vhd:261]
+ERROR: [VRFC 10-724] found '2' definitions of operator "&", cannot determine exact overloaded matching definition for "&" [C:/Users/Admin/ECE520_LiDAR/lidar_accel.vhd:265]
+ERROR: [VRFC 10-9458] unit 'rtl' is ignored due to previous errors [C:/Users/Admin/ECE520_LiDAR/lidar_accel.vhd:19]
+INFO: [VRFC 10-8704] VHDL file 'C:/Users/Admin/ECE520_LiDAR/lidar_accel.vhd' is ignored due to errors
